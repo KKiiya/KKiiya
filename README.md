@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,js,py,cs,lua,go&theme=dark" alt="Languages" /><br><br>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Roblox_Studio_icon_2025.svg" height="50" alt="Roblox Studio" />
+  <img src="https://camo.githubusercontent.com/f1c84fb0fcb207cdcdab108ed7e7ae0324d332e7e03ef84a6c18dd2a8206584b/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f652f65652f526f626c6f785f53747564696f5f69636f6e5f323032352e737667" height="50" alt="Roblox Studio" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://static.wikia.nocookie.net/animatorvsanimation/images/5/52/MinecraftIcon.png/revision/latest?cb=20250423103804" height="50" alt="Minecraft" />
   &nbsp;&nbsp;&nbsp;
